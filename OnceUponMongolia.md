@@ -1,2 +1,2 @@
 # Helpful Material
-* [Git Tutorial](Git-Unity-Tutorial)
+* [Git with Unity](Git-with-Unity-Overview)
